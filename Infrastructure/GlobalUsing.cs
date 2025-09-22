@@ -1,0 +1,1 @@
+﻿global using statusCode = System.Net.HttpStatusCode;
